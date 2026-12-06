@@ -18,7 +18,7 @@ Sou graduando em **Ciência da Computação na UNAMA** (4º semestre, conclusão
 
 Gosto de construir aplicações ponta a ponta: da modelagem do banco de dados e da API REST até o app que o usuário usa. Já liderei tecnicamente projetos acadêmicos e de extensão universitária e curto trabalhar em equipe.
 
-- 🔭 Atualmente trabalhando no **DoaVida**, app de doação de sangue em parceria com a UNAMA (Biomedicina) e um hemocentro
+- 🔭 Desenvolvendo o **DoaVida**, app de doação de sangue em parceria com a UNAMA (Biomedicina) e um hemocentro (atualmente na versão **MVP**)
 - 🌱 Estudando mais a fundo **Spring Boot, APIs REST e modelagem de dados**
 - 🤝 Aberto a oportunidades de **estágio** e a colaborar em projetos
 
@@ -66,6 +66,8 @@ Gosto de construir aplicações ponta a ponta: da modelagem do banco de dados e 
 
 ### 🩸 DoaVida
 App mobile para conectar **doadores e operadores de hemocentro**, desenvolvido como projeto acadêmico em parceria com a UNAMA (Biomedicina) e um hemocentro. Atuei na **liderança técnica**: levantamento de requisitos, documentação, prototipação, definição dos fluxos de negócio e supervisão da arquitetura.
+
+📌 **Status:** MVP (primeira versão funcional), com espaço para evoluir.
 
 - 📱 App nativo em **Java (Android)** com dashboards personalizados, agendamento de doações, emissão de atestados e alertas
 - ⚙️ API REST em **Spring Boot** com banco **PostgreSQL (Supabase)**
